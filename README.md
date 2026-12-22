@@ -5,6 +5,10 @@ database, users, roles, rights and profiles. (Moved out of the HemFoundation pro
 
 ## Run
 
+**Visual Studio 2022 / 2026:** open `HemCongratulations.sln`, then press F5.
+
+**Command line:**
+
 1. Install the .NET 10 SDK and PostgreSQL.
 2. Check the connection in `appsettings.json` → `ConnectionStrings:DefaultConnection`
    (database `Hem_Congratulation`).
